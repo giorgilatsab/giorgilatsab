@@ -24,5 +24,5 @@ Built with: Kotlin · Room Database · Firebase · Android SDK
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=giorgilatsab&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=7F52FF)
 ---
 📫 Get in Touch
-![LinkedIn](https://www.linkedin.com/in/giorgi-latsabidze-1a2962188/)
-![Email](mailto:giorgilatsabidze84@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giorgi-latsabidze-1a2962188/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:giorgilatsabidze84@gmail.com)
